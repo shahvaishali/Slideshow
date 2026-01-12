@@ -1,0 +1,60 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical centering */
+  align-items: center; /* horizontal centering */
+  height: 100vh; /* full screen height */
+  width: 100vw; /* full screen width */
+}
+
+.slideshowWrapper {
+  background-color: #000;
+  height: 400px;
+  overflow: hidden;
+  width: min(600px, 100vw);
+  position: relative;
+}
+
+.image {
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+}
+
+.navButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.6);
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.prev {
+  left: 15px;
+}
+
+.next {
+  right: 15px;
+}
+
+.pageButtons {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+  gap: 8px;
+}
+
+.pageDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: black;
+  border: none;
+  cursor: pointer;
+}
+
+.pageDot.active {
+  background-color: #777;
+}
